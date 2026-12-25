@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mammut Player – Datenschutzerklärung / Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+         max-width: 780px; margin: 0 auto; padding: 24px; line-height: 1.6; }
+  h1 { color: #5B3BF0; }
+  h2 { margin-top: 2em; border-bottom: 1px solid rgba(128,128,128,.3); padding-bottom: .2em; }
+  code { background: rgba(128,128,128,.15); padding: 1px 5px; border-radius: 4px; }
+  nav { margin: 1em 0 2em; }
+  nav a { margin-right: 1em; }
+  hr { margin: 3em 0; border: none; border-top: 1px solid rgba(128,128,128,.3); }
+  footer { color: gray; font-size: .9em; margin-top: 3em; }
+</style>
+</head>
+<body>
+<nav><a href="#de">Deutsch</a><a href="#en">English</a></nav>
+
+<section id="de">
+<h1>Datenschutzerklärung für Mammut Player</h1>
+<p><strong>Stand: 20. Dezember 2026</strong></p>
+<p>Verantwortlich für diese App:<br>
+<strong>Martin Hintermayr</strong><br>
+E-Mail: <a href="mailto:mammutandroid@gmail.com">mammutandroid@gmail.com</a><br>
+GitHub: <a href="https://github.com/hintermayr/">https://github.com/hintermayr/</a></p>
+<p>Diese Datenschutzerklärung gilt für die Android-App <strong>Mammut Player</strong>
+(Paketname <code>com.hintermayr.mammutplayer</code>).</p>
+
+<h2>Kurzfassung</h2>
+<p>Mammut Player ist ein lokaler, offline-orientierter Musikplayer. <strong>Wir erheben,
+speichern und übertragen keinerlei personenbezogene Daten</strong> an den Entwickler oder
+Dritte. Die App enthält keine Analyse-Tools, keine Werbung und keine Benutzerkonten. Sie
+kommuniziert ausschließlich mit Geräten und Servern, die du selbst auswählst, innerhalb
+deines eigenen Netzwerks sowie – beim Internetradio – mit den von dir gewählten
+Streaming-Adressen der Sender.</p>
+
+<h2>Worauf die App zugreift – und warum</h2>
+<ul>
+<li><strong>Audio- und Mediendateien auf deinem Gerät</strong> – um deine Musik zu finden,
+aufzulisten und abzuspielen. Diese Daten verlassen dein Gerät nicht und werden nirgendwohin
+gesendet.</li>
+<li><strong>Von dir eingegebene SMB-/CIFS-Serverdaten</strong> (Host, Freigabe, Ordner,
+Benutzername, Passwort) – werden <strong>ausschließlich lokal</strong> auf deinem Gerät
+gespeichert, damit die App sich mit deinem Netzwerkspeicher verbinden und deine Musik
+durchsuchen und streamen kann. Diese Zugangsdaten werden niemals an den Entwickler oder
+Dritte übertragen; sie gehen nur an den von dir konfigurierten SMB-Server.</li>
+<li><strong>Internetradio</strong> – wenn du einen Radiosender abspielst, verbindet sich die
+App mit der <strong>Streaming-Adresse dieses Senders</strong>, um das Audio zu laden. Diese
+Drittanbieter verarbeiten die Anfrage nach ihren eigenen Datenschutzbestimmungen. Der
+Senderkatalog ist in der App enthalten; es wird kein Nutzungsprofil erstellt.</li>
+<li><strong>Lokales Netzwerk / WLAN</strong> – um DLNA-Geräte (Lautsprecher, Fernseher,
+AV-Receiver) zu finden und Audio an sie zu streamen sowie um deine SMB-Server zu erreichen.
+Dieser gesamte Datenverkehr bleibt in deinem lokalen Netzwerk.</li>
+<li><strong>Bluetooth (Namen verbundener Geräte)</strong> – nur, um den Namen verbundener
+Bluetooth-Audioausgänge anzuzeigen, damit du wählen kannst, wo du hörst. Es werden keine
+Bluetooth-Daten gespeichert oder übertragen.</li>
+<li><strong>Mikrofon-Berechtigung – musikreaktiver Visualizer (optional)</strong> – nur,
+wenn du die reaktiven Effekte im Player einschaltest. Die App liest über den
+System-Visualizer von Android den Pegel und das Frequenzspektrum der Audioausgabe,
+<strong>ausschließlich um die Grafik auf dem Bildschirm</strong> im Takt der Musik zu
+animieren. Das Audio wird nur im Arbeitsspeicher analysiert und <strong>niemals
+aufgezeichnet, gespeichert oder übertragen.</strong> Das ist optional: Ohne Aktivierung
+nutzen die Effekte eine nicht-reaktive Animation.</li>
+<li><strong>Benachrichtigungen</strong> – um Wiedergabe-Steuerungen anzuzeigen, während
+Musik im Hintergrund läuft.</li>
+</ul>
+
+<h2>Verwendete Berechtigungen</h2>
+<ul>
+<li><code>READ_MEDIA_AUDIO</code> / <code>READ_EXTERNAL_STORAGE</code> – Lesen deiner lokalen
+Musik.</li>
+<li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>,
+<code>CHANGE_WIFI_MULTICAST_STATE</code> – Internetradio sowie Verbindung zu SMB-Servern und
+Erkennen/Streamen zu DLNA-Geräten in deinem Netzwerk.</li>
+<li><code>BLUETOOTH_CONNECT</code> – Anzeige der Namen verbundener
+Bluetooth-Ausgabegeräte.</li>
+<li><code>RECORD_AUDIO</code> – optional; nur für den musikreaktiven Visualizer. Wird bei
+Aktivierung zur Laufzeit angefragt und ausschließlich genutzt, um die Audioausgabe für die
+Grafik zu analysieren, niemals für Aufnahmen.</li>
+<li><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>,
+<code>WAKE_LOCK</code>, <code>POST_NOTIFICATIONS</code> – Hintergrund-Wiedergabe und
+Mediensteuerung.</li>
+</ul>
+
+<h2>Datenspeicherung</h2>
+<p>Alle App-Daten (dein Sammlungs-Index, deine Playlists und deine SMB-Server-Einstellungen
+inkl. Passwörter) werden <strong>lokal</strong> auf deinem Gerät im privaten App-Speicher von
+Android abgelegt. Beim Deinstallieren der App werden diese Daten entfernt. Der Entwickler hat
+keinen Zugriff darauf.</p>
+
+<h2>Weitergabe von Daten</h2>
+<p>Wir geben keine Daten weiter, da wir keine erheben. Die App enthält keine Analyse-,
+Tracking- oder Werbe-SDKs von Dritten.</p>
+
+<h2>Kinder</h2>
+<p>Die App richtet sich nicht an Kinder und erhebt wissentlich keine Daten von
+irgendjemandem.</p>
+
+<h2>Änderungen</h2>
+<p>Diese Erklärung kann aktualisiert werden. Die aktuelle Fassung ist stets unter dieser
+Adresse verfügbar.</p>
+
+<h2>Kontakt</h2>
+<p>Bei Fragen zum Datenschutz: <a href="mailto:mammutandroid@gmail.com">mammutandroid@gmail.com</a></p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>Privacy Policy for Mammut Player</h1>
+<p><strong>Last updated: 20 December 2026</strong></p>
+<p>Responsible for this app:<br>
+<strong>Martin Hintermayr</strong><br>
+Email: <a href="mailto:mammutandroid@gmail.com">mammutandroid@gmail.com</a><br>
+GitHub: <a href="https://github.com/hintermayr/">https://github.com/hintermayr/</a></p>
+<p>This privacy policy applies to the Android app <strong>Mammut Player</strong>
+(package name <code>com.hintermayr.mammutplayer</code>).</p>
+
+<h2>Summary</h2>
+<p>Mammut Player is a local, offline-first music player. <strong>We do not collect, store, or
+transmit any personal data</strong> to the developer or any third party. The app has no
+analytics, no advertising, and no user accounts. It communicates only with devices and servers
+that you choose yourself, inside your own network, and – for internet radio – with the
+stations' streaming URLs you select.</p>
+
+<h2>What the App accesses, and why</h2>
+<ul>
+<li><strong>Audio &amp; media files on your device</strong> – to find, list and play your
+music. This data never leaves your device and is not sent anywhere.</li>
+<li><strong>SMB/CIFS server details you enter</strong> (host, share, folder, user name,
+password) – stored <strong>only locally</strong> on your device so the App can connect to
+your network storage to browse and stream your music. These credentials are never transmitted
+to the developer or any third party; they are sent only to the SMB server you configured.</li>
+<li><strong>Internet radio</strong> – when you play a radio station, the App connects to
+<strong>that station's streaming URL</strong> to load the audio. Those third parties process
+the request under their own privacy policies. The station catalogue ships inside the App and
+no usage profile is created.</li>
+<li><strong>Local network / Wi-Fi</strong> – to discover DLNA renderers (speakers, TVs, AV
+receivers) and to stream audio to them, and to connect to your SMB servers. All of this
+traffic stays within your local network.</li>
+<li><strong>Bluetooth (connected device names)</strong> – used only to display the name of
+connected Bluetooth audio outputs so you can choose where to listen. No Bluetooth data is
+stored or transmitted.</li>
+<li><strong>Microphone permission – music-reactive visualiser (optional)</strong> – only if
+you enable the reactive visuals in the player. The App reads the audio output level and
+frequency spectrum through Android's system Visualizer effect <strong>solely to animate the
+on-screen graphics</strong> in time with the music. The audio is analysed in memory only and
+is <strong>never recorded, stored, or transmitted.</strong> This is optional: if you leave it
+off, the visuals use a non-reactive animation instead.</li>
+<li><strong>Notifications</strong> – to show playback controls while music plays in the
+background.</li>
+</ul>
+
+<h2>Permissions used</h2>
+<ul>
+<li><code>READ_MEDIA_AUDIO</code> / <code>READ_EXTERNAL_STORAGE</code> – read your local
+music.</li>
+<li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>,
+<code>CHANGE_WIFI_MULTICAST_STATE</code> – internet radio, and connecting to SMB servers and
+discovering/streaming to DLNA devices on your network.</li>
+<li><code>BLUETOOTH_CONNECT</code> – show connected Bluetooth output device names.</li>
+<li><code>RECORD_AUDIO</code> – optional; only for the music-reactive visualiser. Requested at
+runtime when you enable it, used only to analyse the audio output for the graphics, never to
+make recordings.</li>
+<li><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>,
+<code>WAKE_LOCK</code>, <code>POST_NOTIFICATIONS</code> – background playback and media
+controls.</li>
+</ul>
+
+<h2>Data storage</h2>
+<p>All App data (your library index, your playlists, and your SMB server settings, including
+passwords) is stored <strong>locally</strong> on your device using Android's private app
+storage. Uninstalling the App removes this data. The developer has no access to it.</p>
+
+<h2>Data sharing</h2>
+<p>We do not share any data because we do not collect any. The App contains no third-party
+analytics, tracking or advertising SDKs.</p>
+
+<h2>Children</h2>
+<p>The App is not directed at children and does not knowingly collect any data from
+anyone.</p>
+
+<h2>Changes</h2>
+<p>This policy may be updated. The current version is always available at this address.</p>
+
+<h2>Contact</h2>
+<p>For privacy questions: <a href="mailto:mammutandroid@gmail.com">mammutandroid@gmail.com</a></p>
+</section>
+
+<footer>© 2026 Martin Hintermayr · Mammut Player</footer>
+</body>
+</html>
